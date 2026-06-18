@@ -9,11 +9,13 @@ namespace PracticaAPI_03.Context
         {
         }
         public DbSet<Servicio> Servicios { get; set; }
+        public DbSet<Autorizacion> Autorizaciones { get; set; }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             base.OnModelCreating(modelBuilder);
             modelBuilder.Entity<Servicio>().ToTable("Servicios");
+            modelBuilder.Entity<Autorizacion>().ToTable("Autorizaciones");
         }
     }
 }
